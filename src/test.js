@@ -73,7 +73,7 @@ function revertColor() {
     for (let z = 0; z < elementsalphabets.length; z++) {
         elementsalphabets[z].style.backgroundColor = "black";
     }
-    refdiv.backgroundColor = "black";
+    refdiv.style.backgroundColor = "black";
 }
 
 
